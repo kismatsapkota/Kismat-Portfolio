@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Kismat Sapkota</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Kismat Sapkota</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/profile-pic.png" alt="Kismat Sapkota profile picture"/>
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Kismat Sapkota</h1>
+        <p class="section__text__p2"></p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/Kismat_resume.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon link-icon"
+            onclick="location.href='https://github.com/kismatsapkota';"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon link-icon"
+            onclick="location.href='https://www.linkedin.com/in/kismat-sapkota-931541372/'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/about-pic.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+         <div class="about-containers">
+  <div class="details-container experience-education">
+    <img src="./assets/experience.png" alt="Experience icon" class="icon contact-icon" />
+    <div>
+      <h3>Experience</h3>
+      <p>Currently Studying</p>
+    </div>
+  </div>
+  <div class="details-container experience-education">
+    <img src="./assets/education.png" alt="Education icon" class="icon contact-icon" />
+    <div>
+      <h3>Education</h3>
+      <p>SEE<br />XII Computer Science</p>
+    </div>
+  </div>
+</div>
+
+          <div class="text-container">
+            <p>
+             My name is Kismat Sapkota, born on February 14, 2007, in Myagdi, Nepal. Currently, I reside in Bharatpur, Chitwan, where I continue to pursue my academic and professional growth. I have completed both the SEE and SLC examinations with a specialization in Computer Science, which has provided me with a strong foundation in the principles of computing and information technology.</p>
+
+<p>Throughout my studies and personal projects, I have cultivated a diverse skill set that I proudly showcase on this website. These skills include web development, photo editing, video editing, and various aspects of technology such as artificial intelligence and robotics. My passion lies in exploring how these emerging technologies can be leveraged to solve real-world problems and innovate across different industries.</p>
+
+<p>In addition to my technical abilities, I am deeply interested in the creative process behind digital media. Through photo and video editing, I strive to produce compelling visual content that complements my technical expertise. I am committed to continuous learning and development, aiming to stay current with the latest trends in technology and digital creativity.</p>
+
+<p>Looking ahead, I am eager to contribute to the rapidly evolving fields of AI, robotics, and web development. I approach every challenge with enthusiasm and a dedication to excellence, hoping to make a meaningful impact in the technological landscape while constantly expanding my horizons.</p>
+            </p>
+          </div>
+        </div>
+      </div>
+     
+    </section>
+  
+<section id="skills">
+  <p class="section__text__p1">My Abilities</p>
+  <h1 class="title">Skills</h1>
+  <div class="experience-details-container">
+    <div class="about-containers">
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Languages</h2>
+        <article>
+        <img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Nepali (Fluently), English, Hindi</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Computer Skills</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Operating mobile software, Internet usage</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Accounting & Creativity</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Accounting, Creativity</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Vehicle Skills</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Cycle, Scooter, Bike / Motorcycle</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Cooking</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Enough to feed myself and my family</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Physical Games</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Badminton and Table Tennis</p>
+        </article>
+      </div>
+
+      <div class="details-container">
+        <h2 class="experience-sub-title">Handy Skills</h2>
+        <article>
+<img src="./assets/checkmark.png" alt="Checkmark icon" class="icon contact-icon" />
+          <p>Basic Plumbing and Electrical</p>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <p class="section__text__p1">Get in Touch</p>
+  <h1 class="title">Contact Me</h1>
+
+  <!-- First container: Email & LinkedIn -->
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+      <img
+        src="./assets/email.png"
+        alt="Email icon"
+        class="icon contact-icon email-icon"
+      />
+      <p>sapkotakismat4@gmail.com</p>
+    </div>
+    <div class="contact-info-container">
+      <img
+        src="./assets/linkedin.png"
+        alt="LinkedIn icon"
+        class="icon contact-icon"
+      />
+      <p><a href="https://www.linkedin.com/in/kismat-sapkota-931541372/">LinkedIn</a></p>
+    </div>
+  </div>
+
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+      <img
+        src="./assets/instagram.png"
+        alt="Instagram icon"
+        class="icon contact-icon"
+      />
+      <p><a href="https://www.instagram.com/kismat_sapkota1/">Instagram </a></p>
+    </div>
+    <div class="contact-info-container">
+     <img
+  src="./assets/phone.png"
+  alt="Phone icon"
+  class="icon contact-icon"
+  draggable="false"
+  oncontextmenu="return false;"
+/>
+
+      <p>+977 9761621434</p>
+    </div>
+  </div>
+</section>
+
+
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2025 Kismat Sapkota. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
